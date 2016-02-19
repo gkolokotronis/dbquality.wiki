@@ -1,6 +1,6 @@
 # Welcome to the dbquality wiki
 
-In the wiki you can learn:
+In the wiki you can learn how to:
 
-1. [Building dbquality](https://github.com/gkolokotronis/dbquality/wiki/How-to-build-the-code)
-2. [Running dbquality](https://github.com/gkolokotronis/dbquality/wiki/Running-dbquality)
+1. [Build dbquality](https://github.com/gkolokotronis/dbquality/wiki/How-to-build-the-code)
+2. [Execute dbquality](https://github.com/gkolokotronis/dbquality/wiki/Running-dbquality)
