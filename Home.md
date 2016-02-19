@@ -1,1 +1,1 @@
-Welcome to the dbquality wiki!
+# Welcome to the dbquality wiki
