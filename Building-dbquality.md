@@ -1,4 +1,4 @@
-# How to build the code
+# Building dbquality
 
 In order to build the code you need to first download the code. Then you can simply go to the root directory of the folder and execute the below:
 
