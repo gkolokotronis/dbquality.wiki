@@ -33,3 +33,11 @@ Edit the application.properties file in order to look like the example below (I 
     #checks location
     checks.distinct.xml.location=/home/user1/workspace/dbquality/checks/distinctchecks.xml
     checks.custom.xml.location=/home/user1/workspace/dbquality/checks/customchecks.xml
+
+##Distinct checks xml
+
+In this section I will describe how to create a distinct check xml for the dbquality.
+
+##Custom checks xml
+
+In this section I will describe how to create a custom check xml for the dbquality.
