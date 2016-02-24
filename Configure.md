@@ -18,3 +18,7 @@ Here is a sample of a distinct xml:
 ##Custom checks xml
 
 In this section I will describe how to create a custom check xml for the dbquality.
+
+The custom checks xml must follow the [customchecks.xsd](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/customchecks.xsd).
+
+Here is a sample of a distinct xml:
