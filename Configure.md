@@ -10,6 +10,11 @@ Copy this .jar file under any directory you want. Copy and paste the [applicatio
 
 In this section I will describe how to create a distinct check xml for the dbquality.
 
+The distinct checks xml must follow the [distinctchecks.xsd](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/distinctchecks.xsd).
+
+Here is a sample of a distinct xml:
+
+
 ##Custom checks xml
 
 In this section I will describe how to create a custom check xml for the dbquality.
