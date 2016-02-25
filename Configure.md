@@ -29,7 +29,7 @@ Here is a sample of a distinct xml:
 				    <value>3</value>
 			    </values>
 			    <nullable>false</nullable>
-			    <whereClause></whereClause>
+			    <whereClause>WHERE ACCOUNT_NUM > 100</whereClause>
 		    </column>
 					
 		    <column>
