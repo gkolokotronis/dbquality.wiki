@@ -14,7 +14,39 @@ The distinct checks xml must follow the [distinctchecks.xsd](https://github.com/
 
 Here is a sample of a distinct xml:
 
-
+    <?xml version="1.0" encoding="UTF-8"?>
+    <distinct>
+	    <columns>
+		    <column>
+			    <id>1</id>
+			    <name>UNIQUE_ACCOUNT_NUM</name>
+			    <tableName>TEST_TABLE</tableName>
+			    <databaseName>U_GEORGIOS</databaseName>
+			    <type>INTEGER</type>
+			    <values>
+				    <value>1</value>
+				    <value>2</value>
+				    <value>3</value>
+			    </values>
+			    <nullable>false</nullable>
+			    <whereClause></whereClause>
+		    </column>
+					
+		    <column>
+			    <id>2</id>
+			    <name>ACCOUNT_NUM</name>
+			    <tableName>TEST_TABLE</tableName>
+			    <databaseName>U_GEORGIOS</databaseName>
+			    <type>VARCHAR</type>
+			    <values>
+				    <value>1</value>
+				    <value>2</value>
+				    <value>3</value>
+			    </values>
+			    <nullable>false</nullable>
+		    </column>
+	    </columns>
+    </distinct>
 ##Custom checks xml
 
 In this section I will describe how to create a custom check xml for the dbquality.
