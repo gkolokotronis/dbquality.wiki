@@ -69,4 +69,4 @@ In this section I will describe how to create a custom check xml for the dbquali
 
 The custom checks xml must follow the [customchecks.xsd](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/customchecks.xsd).
 
-Here is a sample of a distinct xml:
+Here is a sample of a custom xml:
