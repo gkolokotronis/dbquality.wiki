@@ -53,13 +53,13 @@ The first check will be transormed to the below SQL statement:
 
     SELECT DISTINCT UNIQUE_ACCOUNT_NUM FROM DATABASENAME.TEST_TABLE WHERE ACCOUNT_NUM > 100;
 
-It will be expected that the result will be INTEGER values and have no NULL values because of the <type> and <nullable> tags. In addition, the result should be a subset of the <values> tag.
+It will be expected that the result will be INTEGER values and have no NULL values because of the `<type>` and `<nullable>` tags. In addition, the result should be a subset of the `<values>` tag.
 
 The second check will be transformed to the below SQL statement:
 
     SELECT DISTINCT EXTRACT_DATE FROM DATABASENAME.TEST_TABLE;
 
-It will be expected that the result will be DATE values and may have NULL values because of the <type> and <nullable> tags. Please note that if the <type> is DATE, then we need to have the <dateFormat> tag which indicates the format of the date(The <dateFormat> tag follows [the date and time patterns of SimpleDateFormat](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)).  In addition, the result should be a subset of the <values> tag.
+It will be expected that the result will be DATE values and may have NULL values because of the `<type>` and `<nullable>` tags. Please note that if the `<type>` is DATE, then we need to have the `<dateFormat>` tag which indicates the format of the date(The `<dateFormat>` tag follows [the date and time patterns of SimpleDateFormat](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)).  In addition, the result should be a subset of the `<values>` tag.
 
     
 
