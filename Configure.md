@@ -21,7 +21,7 @@ Here is a sample of a distinct xml:
 			    <id>1</id>
 			    <name>UNIQUE_ACCOUNT_NUM</name>
 			    <tableName>TEST_TABLE</tableName>
-			    <databaseName>U_GEORGIOS</databaseName>
+			    <databaseName>DATABASENAME</databaseName>
 			    <type>INTEGER</type>
 			    <values>
 				    <value>1</value>
@@ -47,6 +47,13 @@ Here is a sample of a distinct xml:
 		    </column>
 	    </columns>
     </distinct>
+
+The first check will translate to the below SQL statement:
+
+    SELECT DISTINCT UNIQUE_ACCOUNT_NUM FROM DATABASENAME.TEST_TABLE WHERE ACCOUNT_NUM > 100;
+
+It will be expected that the result will be Integer values and have no NULL values because of the <type> and <nullable> tags. In addition, the result should be a subset of the <values> tag.
+
 ##Custom checks xml
 
 In this section I will describe how to create a custom check xml for the dbquality.
