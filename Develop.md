@@ -11,4 +11,4 @@ Actually is very easy to start playing with the code. Let's see the steps:
     
 5. Start Eclipse and import the project.
 6. Now you can start editing the code.
-7. In order to run and/or debug the program you will need to put the application.properties file in the root of the folder where the code was copied.
+7. In order to run and/or debug the program you will need to put the [application.properties](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/application.properties) file in the root of the folder where the code was copied.
