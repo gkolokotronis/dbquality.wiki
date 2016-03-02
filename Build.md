@@ -16,6 +16,6 @@ You can also combine both commands by using
 
     mvn compile package
 
-After building the code, a folder named target will be created and inside you will find a file named dbquality-1.0-SNAPSHOT-jar-with-dependencies.jar. Congratulations, you now have the dbquality executable. 
+After building the code, a folder named **target** will be created and inside you will find a file named **dbquality-1.0-SNAPSHOT-jar-with-dependencies.jar**. Congratulations, you now have the dbquality executable.
 
 Now let's [see what configuration is needed prior executing the jar](https://github.com/gkolokotronis/dbquality/wiki/Configure).
