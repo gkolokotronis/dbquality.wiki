@@ -129,13 +129,13 @@ Here you need to specify which database you are using. Valid values for now are 
     teradata.password=teradata_password
     teradata.database.url=jdbc:teradata://198.168.10.1 
 
-In case you are using `teradata` as `database.type` then you need to enter your teradata username, passowrd and database url in the corresponding fields. If you are using `mysql` you can skip the above.
+In case you are using `teradata` as `database.type` then you need to enter your teradata username, password and database url in the corresponding fields. If you are using `mysql` you can skip the above.
 
     mysql.username=mysql_username
     mysql.password=mysql_password
     mysql.database.url=jdbc:mysql://localhost:3306
 
-In case you are using `mysql` as `database.type` then you need to enter your mysql username, passowrd and database url in the corresponding fields. If you are using `teradata` you can skip the above.
+In case you are using `mysql` as `database.type` then you need to enter your mysql username, password and database url in the corresponding fields. If you are using `teradata` you can skip the above.
 
     checks.distinct.run=true
     checks.custom.run=true
