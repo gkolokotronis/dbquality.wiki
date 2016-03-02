@@ -110,9 +110,36 @@ The second check will be transformed to the below SQL statement:
     SELECT COUNT(*)
     FROM DATABASENAME.TEST_TABLE
     WHERE ACCOUNT_NUM IS NULL
-
 The difference with the first row lays in the expected result. This check expects the result of the SQL query to be greater than or equal to zero as it can be understood from the `<expectedCountCheck>` and `<expectedCount>` tags.
 
 
 ##Application.properties
 
+In order for the dbquality to run, you need to have the [application.properties](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/application.properties) file located in the directory of the executable jar. Let's go one by one the lines in the application.properties and explain them:
+
+    database.type=
+
+Here you need to specify which database you are using. Valid values for now are mysql and teradata which are cas sensitive (MYSQL, MySQL, Teradata, TERADATA etc will not work)
+
+
+    teradata.username=teradata_username
+    teradata.password=teradata_password
+    teradata.database.url=jdbc:teradata://198.168.10.1 
+
+In case you are using `teradata` as `database.type` then you need to enter your teradata username, passowrd and database url in the corresponding fields. If you are using `mysql` you can skip the above.
+
+    mysql.username=mysql_username
+    mysql.password=mysql_password
+    mysql.database.url=jdbc:mysql://localhost:3306
+
+In case you are using `mysql` as `database.type` then you need to enter your mysql username, passowrd and database url in the corresponding fields. If you are using `teradata` you can skip the above.
+
+    checks.distinct.run=true
+    checks.custom.run=true
+
+You need to specify what checks you want to execut. Valid values are `true` or `false`. Empty value will be treated as `false`
+
+    checks.distinct.xml.location=/home/username/distinctchecks.xml
+    checks.custom.xml.location=/home/username/customchecks.xml
+
+You need to specify the location of the [Distinct checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#distinct-checks-xml) and the location of the [Custom checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#custom-checks-xml). If the `checks.distinct.run` was set to `false` then you can skip the `checks.distinct.xml.location` as well.
