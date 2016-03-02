@@ -104,3 +104,11 @@ The first check will be transformed to the below SQL statement:
     WHERE ACCOUNT_NUM IS NULL
 
 It expects the result to be equal to zero as it can be understood from the `<expectedCountCheck>` and `<expectedCount>` tags. In case this does not validate it will provide an error message in the error log.
+
+The second check will be transformed to the below SQL statement:
+
+    SELECT COUNT(*)
+    FROM DATABASENAME.TEST_TABLE
+    WHERE ACCOUNT_NUM IS NULL
+
+The difference with the first row lays in the expected result. This check expects the result of the SQL query to be greater than or equal to zero as it can be understood from the `<expectedCountCheck>` and `<expectedCount>` tags.
