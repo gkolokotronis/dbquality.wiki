@@ -1,10 +1,12 @@
 #Configure
 
-Ok, now that you have [builded and packaged the code](https://github.com/gkolokotronis/dbquality/wiki/Build) let's see what else you need before executing dbquality.
+Ok, now that you have [builded and packaged the code](https://github.com/gkolokotronis/dbquality/wiki/Build) let's follow the below steps before executing dbquality.
 
-After building the code, a folder named **target** will be created and inside you will find a file named **dbquality-1.0-SNAPSHOT-jar-with-dependencies.jar**
-
-Copy this .jar file under any directory you want. Copy and paste the [application.properties](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/application.properties) file under the same directory. Edit the application.properties file in order to match your details (I believe every property is self explanatory and I do not need to comment on each one).
+1. Copy the **dbquality-1.0-SNAPSHOT-jar-with-dependencies.jar** file under any directory you want. 
+2. Create at least one of the below and place it in whatever directory you like:
+    1. [Distinct checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#distinct-checks-xml)
+    2. [Custom checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#custom-checks-xml)
+3.  Edit the [application.properties](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/application.properties) by following [the instructions on how to edit the application.properties](https://github.com/gkolokotronis/dbquality/wiki/Configure#applicationproperties) and place it under the same directory with the **dbquality-1.0-SNAPSHOT-jar-with-dependencies.jar**. 
 
 ##Distinct checks xml
 
