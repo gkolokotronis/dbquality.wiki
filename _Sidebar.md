@@ -3,5 +3,6 @@
 * [Configure](https://github.com/gkolokotronis/dbquality/wiki/Configure#configure)
     * [Distinct checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#distinct-checks-xml)
     * [Custom checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#custom-checks-xml)
+    * [application.properties](https://github.com/gkolokotronis/dbquality/wiki/Configure#applicationproperties)
 * [Execute](https://github.com/gkolokotronis/dbquality/wiki/Execute)
 * [Develop](https://github.com/gkolokotronis/dbquality/wiki/Develop)
