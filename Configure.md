@@ -120,9 +120,9 @@ The difference with the first row lays in the expected result. This check expect
 
 In order for the dbquality to run, you need to have the [application.properties](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/application.properties) file located in the directory of the executable jar. Let's go one by one the lines in the application.properties and explain them:
 
-    database.type=
+    database.type=mysql
 
-Here you need to specify which database you are using. Valid values for now are mysql and teradata which are cas sensitive (MYSQL, MySQL, Teradata, TERADATA etc will not work)
+Here you need to specify which database you are using. Valid values for now are `mysql` and `teradata` which are ***case sensitive** (MYSQL, MySQL, Teradata, TERADATA etc will not work)
 
 
     teradata.username=teradata_username
