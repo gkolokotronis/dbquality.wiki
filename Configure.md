@@ -122,7 +122,7 @@ In order for the dbquality to run, you need to have the [application.properties]
 
     database.type=mysql
 
-Here you need to specify which database you are using. Valid values for now are `mysql` and `teradata` which are ***case sensitive** (MYSQL, MySQL, Teradata, TERADATA etc will not work)
+Here you need to specify which database you are using. Valid values for now are `mysql` and `teradata` which are **case sensitive** (MYSQL, MySQL, Teradata, TERADATA etc will not work)
 
 
     teradata.username=teradata_username
