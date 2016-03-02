@@ -145,4 +145,4 @@ You need to specify what checks you want to execut. Valid values are `true` or `
     checks.distinct.xml.location=/home/username/distinctchecks.xml
     checks.custom.xml.location=/home/username/customchecks.xml
 
-You need to specify the location of the [Distinct checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#distinct-checks-xml) and the location of the [Custom checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#custom-checks-xml). If the `checks.distinct.run` was set to `false` then you can skip the `checks.distinct.xml.location` as well.
+You need to specify the location of the [Distinct checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#distinct-checks-xml) and the location of the [Custom checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#custom-checks-xml). If the `checks.distinct.run` was set to `false` then you can skip the `checks.distinct.xml.location` as well. Same applis for `checks.custom.xml.location`.
