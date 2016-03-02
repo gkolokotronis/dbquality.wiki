@@ -49,15 +49,18 @@ Here is a sample of a distinct xml:
 	    </columns>
     </distinct>
 
-The first check will be transormed to the below SQL statement:
+The first check will be transformed to the below SQL statement:
 
-    SELECT DISTINCT UNIQUE_ACCOUNT_NUM FROM DATABASENAME.TEST_TABLE WHERE ACCOUNT_NUM > 100;
+    SELECT DISTINCT UNIQUE_ACCOUNT_NUM 
+    FROM DATABASENAME.TEST_TABLE 
+    WHERE ACCOUNT_NUM > 100;
 
 It will be expected that the result will be INTEGER values and have no NULL values because of the `<type>` and `<nullable>` tags. In addition, the result should be a subset of the `<values>` tag.
 
 The second check will be transformed to the below SQL statement:
 
-    SELECT DISTINCT EXTRACT_DATE FROM DATABASENAME.TEST_TABLE;
+    SELECT DISTINCT EXTRACT_DATE 
+    FROM DATABASENAME.TEST_TABLE;
 
 It will be expected that the result will be DATE values and may have NULL values because of the `<type>` and `<nullable>` tags. Please note that if the `<type>` is DATE, then we need to have the `<dateFormat>` tag which indicates the format of the date(The `<dateFormat>` tag follows [the date and time patterns of SimpleDateFormat](https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html)).  In addition, the result should be a subset of the `<values>` tag.
 
@@ -70,3 +73,34 @@ In this section I will describe how to create a custom check xml for the dbquali
 The custom checks xml must follow the [customchecks.xsd](https://github.com/gkolokotronis/dbquality/blob/master/src/main/resources/customchecks.xsd).
 
 Here is a sample of a custom xml:
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <custom>
+	    <checks>
+		    <check>
+			    <checkName>TESTING_ACCOUNT_NUM_NULL_1</checkName>
+			    <tableName>TEST_TABLE</tableName>
+			    <databaseName>DATABASENAME</databaseName>	
+			    <whereClause>WHERE ACCOUNT_NUM IS NULL</whereClause>
+			    <expectedCountCheck>EQUAL_TO</expectedCountCheck>
+			    <expectedCount>0</expectedCount>
+		    </check>
+    
+		    <check>
+			    <checkName>TESTING_ACCOUNT_NUM_NULL_2</checkName>
+			    <tableName>TEST_TABLE</tableName>
+			    <databaseName>DATABASENAME</databaseName>	
+			    <whereClause>WHERE ACCOUNT_NUM IS NULL</whereClause>
+			    <expectedCountCheck>GREATER_THAN_OR_EQUAL_TO</expectedCountCheck>
+			    <expectedCount>0</expectedCount>
+		    </check>
+	    <checks>
+    </custom>
+
+The first check will be transformed to the below SQL statement:
+
+    SELECT COUNT(*)
+    FROM DATABASENAME.TEST_TABLE
+    WHERE ACCOUNT_NUM IS NULL
+
+It expects the result to be equal to zero as it can be understood from the `<expectedCountCheck>` and `<expectedCount>` tags. In case this does not validate it will provide an error message in the error log.
