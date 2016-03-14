@@ -34,3 +34,5 @@ Once no `(ERROR)` messages are in the `dbquality.log` you should check the `dbqu
     19:02:50.852 (VALIDATION_ERROR) - Error on DISTINCT check 6. Cannot parse value 2016-01-06 as DATE with dateformat: dd/MM/yy Found in column: EXTRACT_DATE Table: TEST_TABLE Database: TEST_DATABASE
     19:02:50.852 (VALIDATION_ERROR) - Error on DISTINCT check 6. Value found: 2016-01-06 but expecting one of [31/12/15, 28/02/15, 31/03/15]
     19:02:50.906 (VALIDATION_ERROR) - Error on CUSTOM check TESTING_ACCOUNT_NUM_NULL3, the value: 0 needs to be GREATER_THAN 0
+
+When you fix all the issues with your data and you need to run again the dbquality you don't need to delete the logs. dbquality will automatically rename the old logs by appending a number at the end of log files and will create new files for the new run.
