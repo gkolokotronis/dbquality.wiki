@@ -21,6 +21,16 @@ If you did not change anything in the (log4j2.xml)[https://github.com/gkolokotro
     ...
     19:02:50.908 (INFO ) - Application Ended
 
-Now check to see if the messages contain any (ERROR) messages. If the messages are too much you can check in the 'logs
+Now check to see if the messages contain any (ERROR) messages. If the messages are too much you can check in the `logs` directory. You will find the below files:
 
+1. dbquality.log
+2. dbquality-result.log
 
+It is suggested to check first the dbquality.log file. If there are any `(ERROR)` messages then it means something went wrong and it will also have a message stating what is the problem. If no `(ERROR)` messages are there then it means that dbquality was executed successfully. 
+
+Once no `(ERROR)` messages are in the `dbquality.log` you should check the `dbquality-result.log`. If it is empty then it means your database passed all the checks you created. If it is not empty it means the database did not pass some of the checks. You should go and check the messages one by one and find out which checks failed to pass. An example of errors in `dbquality-result.log` can be seen below:
+
+    19:02:50.851 (VALIDATION_ERROR) - Error on DISTINCT check 6. Cannot parse value 2016-01-06 as DATE with dateformat: dd/MM/yy Found in column: EXTRACT_DATE Table: TEST_TABLE Database: TEST_DATABASE
+    19:02:50.852 (VALIDATION_ERROR) - Error on DISTINCT check 6. Cannot parse value 2016-01-06 as DATE with dateformat: dd/MM/yy Found in column: EXTRACT_DATE Table: TEST_TABLE Database: TEST_DATABASE
+    19:02:50.852 (VALIDATION_ERROR) - Error on DISTINCT check 6. Value found: 2016-01-06 but expecting one of [31/12/15, 28/02/15, 31/03/15]
+    19:02:50.906 (VALIDATION_ERROR) - Error on CUSTOM check TESTING_ACCOUNT_NUM_NULL3, the value: 0 needs to be GREATER_THAN 0
