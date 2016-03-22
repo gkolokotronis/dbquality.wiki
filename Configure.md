@@ -140,9 +140,26 @@ In case you are using `mysql` as `database.type` then you need to enter your mys
     checks.distinct.run=true
     checks.custom.run=true
 
-You need to specify what checks you want to execut. Valid values are `true` or `false`. Empty value will be treated as `false`
+You need to specify what checks you want to execute. Valid values are `true` or `false`. Empty value will be treated as `false`
 
     checks.distinct.xml.location=/home/username/distinctchecks.xml
     checks.custom.xml.location=/home/username/customchecks.xml
 
 You need to specify the location of the [Distinct checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#distinct-checks-xml) and the location of the [Custom checks xml](https://github.com/gkolokotronis/dbquality/wiki/Configure#custom-checks-xml). If the `checks.distinct.run` was set to `false` then you can skip the `checks.distinct.xml.location` as well. Same applies for `checks.custom.xml.location`.
+
+    locale.country=US
+    locale.language=en
+
+You need to specify the locale settings. If you want to translate dbquality to your own language you need to create an applicationmessages_CC_LL.properties. 
+CC represents the (country code)[https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2] 
+LL represents the (language code)[https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes]
+
+Let's say we added in application.properties the `locale.country=CA` (Canada) and `locale.language=fr` (French) and the default locale of our java installation is `en_US` (English and United States). The dbquality will look for the below applicationmessages.properties in the following order:
+
+1. applicationmessages_fr_CA.properties
+2. applicationmessages_fr.properties
+3. applicationmessages_en_US.properties
+4. applicationmessages_en.properties
+5. applicationmessages.properties
+
+It is understood that the default `applicationmessages.properties` file should always be there
